@@ -1,4 +1,4 @@
-# Computable Linear Algebra
+# Computable Isotypic Decomposition
 
 A Lean 4 formalization of parts of Konrad Burnik’s *Uniform Computability of
 Isotypic Block Diagonalization for Finite-Group Representations*. The development
